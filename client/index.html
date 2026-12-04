@@ -25,7 +25,7 @@
     const local = ['localhost','127.0.0.1'].includes(location.hostname);
     const apiBase = local ? 'http://localhost:8000' : location.origin;
     const options = {
-      api: { url: `${apiBase}/chatkit`, domainKey: 'local-dev', uploadStrategy: { type: 'direct', uploadUrl: `${apiBase}/files` } },
+      api: { url: `${apiBase}/chatkit`, domainKey: 'domain_pk_6b121f7229bc8196805699aea04c77380d9082c091f6a944', uploadStrategy: { type: 'direct', uploadUrl: `${apiBase}/files` } },
       locale: 'es',
       theme: { colorScheme: 'dark', radius: 'pill', density: 'normal', typography: { baseSize: 16 } },
       composer: { placeholder: 'Contame qué estás intentando aprender…', attachments: {
